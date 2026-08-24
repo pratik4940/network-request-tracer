@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Generated reports
+evidence/*.json
+evidence/**/*.json
+
+# Packet captures
+evidence/*.pcap
+evidence/*.pcapng
+evidence/**/*.pcap
+evidence/**/*.pcapng
+
+# Generated evidence
+evidence/wireshark_captures/
+
+# Logs
+*.log
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Local test output
+tmp/
+temp/
+
+# Packet captures
+*.pcap
+*.pcapng
+*.pca
+
+# Generated reports
+*.json
+
+# Generated evidence
+evidence/
